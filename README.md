@@ -1,3 +1,4 @@
 ## openGIRAÊ
 
-Projeto open-source encerrado. Obrigado a todos que colaboraram!
+Moved to https://github.com/lyricalsoul/opengirae
+Movido para https://github.com/lyricalsoul/opengirae
